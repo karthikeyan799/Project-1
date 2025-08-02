@@ -1,0 +1,44 @@
+.find {
+    font-size: 4.2em;
+}
+
+img {
+
+    height: 200px;
+    width: 200px;
+}
+.g1{
+    border-bottom-left-radius: 50%;
+     border-top-left-radius: 50%;
+
+}
+.g4{
+     border-bottom-right-radius: 50%;
+     border-top-right-radius: 50%;
+}
+.g2, .g3{
+    border-radius: 20px;
+}
+.img{
+    display: flex;
+    flex-wrap:wrap;
+    gap: 20px;
+}
+.get{
+    background-color: rgb(59, 235, 20);
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+.play{
+    padding: 10px 20px;
+}
+.playBi{
+    /* padding: 20px; */
+    font-weight: 700;
+    /* font-size: xx-large; */
+    /* padding: 10px; */
+    background-color: aliceblue;
+}
+.blue{
+    background-color:rgb(83, 83, 224);
+}

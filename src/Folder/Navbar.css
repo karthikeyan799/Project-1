@@ -1,0 +1,17 @@
+.stHead{
+background-color: #d5deef;
+}
+
+.nav-link{
+    color: black;
+    font-weight: 700;
+}
+.end .register{
+    color: white;
+    background-color: blue;
+    border-radius: 70px;
+}
+.yelo{
+    padding: 5px;
+    height: 35px;
+}
